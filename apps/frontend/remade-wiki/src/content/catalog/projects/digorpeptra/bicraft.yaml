@@ -1,0 +1,26 @@
+slug: bicraft
+name: BIcraft
+authors: [digorpeptra]
+repository: https://github.com/digorpeptra/BIcraft
+originals:
+- microsoft-power-bi
+category: productivity
+languages:
+- Rust
+- TypeScript
+platforms:
+- Windows
+- Linux
+- macOS
+status: alpha
+compatibility: partial
+summary: Reads, edits and writes Power BI files (PBIX, PBIT, PBIP, TMDL), with DAX validation, Power Query refresh, a desktop app and an MCP server.
+description: A Rust implementation of Power BI file formats and authoring. Reads PBIX, PBIT and PBIP projects (TMDL, TMSL, PBIR, legacy layouts) and writes full PBIX files with its own VertiPaq encoder and XPress9 codec. Authors models and reports, validates DAX, refreshes data with its own Power Query M evaluator, renders report pages, and exposes every operation through a desktop app, a browser app, a CLI and an MCP server for AI agents.
+license: MIT OR Apache-2.0
+docs: https://github.com/digorpeptra/BIcraft#readme
+limitations: Pre-1.0. Not a full Analysis Services engine; a few DAX forms are left. Connectors are tested against local test servers, not real tenants. Files are checked in Power BI Desktop; the Power BI service and Report Server are untested. Binaries are unsigned. Full compatibility is not claimed.
+screenshots:
+  - src: https://raw.githubusercontent.com/digorpeptra/BIcraft/main/docs/images/bicraft-app-light.png
+    alt: "BIcraft desktop app: report view with a fictional sales dashboard, light theme."
+  - src: https://raw.githubusercontent.com/digorpeptra/BIcraft/main/docs/images/bicraft-app-dark.png
+    alt: "BIcraft desktop app: the same report, dark theme."
