@@ -1,3 +1,4 @@
+# Scope and compatibility are maintainer-reported in the repository (README, CLEAN_ROOM.md, docs/compat/).
 slug: salescompel
 name: SalesCompel
 authors: [occupysaas]
@@ -11,12 +12,12 @@ languages:
 platforms:
   - Web
 status: experimental
-compatibility: targeting
-summary: Salesforce-style accounts, contacts and a limited compatibility API with a web record editor.
-description: Independent Salesforce replacement targeting client, data and customization compatibility. Implements tenant-isolated Account and Contact CRUD, describe, limited queries and external-ID upsert with a Go/PostgreSQL backend and Vue record editor.
+compatibility: partial
+summary: A Salesforce-style CRM with a compatible REST, SOQL and Bulk API, dynamic objects, reports and a web record editor.
+description: Independent Salesforce replacement targeting client, data and customization compatibility, built with Go, PostgreSQL and Vue. Implements tenant-isolated dynamic objects and typed fields, a SOQL engine, Composite and Collections, Bulk API 2.0, OAuth login, Metadata API deploys, Recycle Bin, Lead conversion, and reports and dashboards. Unmodified sf CLI, JSforce and simple-salesforce queries pass its acceptance tests.
 license: Apache-2.0
-docs: https://github.com/occupysaas/salescompel/blob/main/docs/compat/plan-2-implementation.md
-limitations: Not production-ready or certified Salesforce-compatible. The implemented API is a limited subset; broader protocol, security and migration support remains pending.
+docs: https://github.com/occupysaas/salescompel/blob/main/docs/superpowers/specs/2026-11-04-salescompel-first-release-roadmap-design.md
+limitations: Not production-ready or certified Salesforce-compatible; an early 0.x preview is the next goal. Apex, Flow, LWC, Aura and Visualforce are excluded from the first release. SOSL, several SOQL features, limit enforcement and broader migration, security and integration support remain pending.
 screenshots:
   - src: https://raw.githubusercontent.com/occupysaas/salescompel/main/docs/pics/ui-prototype.png
     alt: "SalesCompel: contact list and CRM navigation."
