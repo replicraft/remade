@@ -1,0 +1,15 @@
+# The upstream README describes early development: completed spikes and a foundation binary that only prints its version.
+slug: signxline
+name: signxline
+authors: [occupysaas]
+repository: https://github.com/occupysaas/signxline
+originals: [docusign-esignature]
+category: productivity
+languages: [Rust]
+status: planned
+compatibility: targeting
+summary: A planned e-signature platform aiming to be wire-compatible with the Docusign eSignature REST API.
+description: A planned clean-room electronic-signature platform targeting wire compatibility with the Docusign eSignature REST API v2.1, so applications using Docusign's official SDKs could switch by changing only OAuth and REST base paths and credentials. The repository currently provides feasibility spikes, a Rust workspace, CI, a roadmap and contributor plans.
+license: Apache-2.0
+docs: https://github.com/occupysaas/signxline/blob/main/docs/paths/README.md
+limitations: Planned; no usable signing service yet. The foundation binary only prints its version, and the compatibility matrix lists no implemented API surfaces. Docusign SDK compatibility is a goal and has not been demonstrated.
