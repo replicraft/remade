@@ -3138,3 +3138,9 @@
   name: RustRover
   url: https://www.jetbrains.com/rust/
   category: developer-tools
+- slug: docusign-esignature
+  vendor: docusign
+  name: Docusign eSignature
+  url: https://www.docusign.com/products/electronic-signature
+  category: productivity
+  aliases: [Docusign]
