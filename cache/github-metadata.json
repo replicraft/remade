@@ -1,25 +1,25 @@
 {
   "repositories": {
     "aalzard/subcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 59,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:23:33Z",
-      "stars": 480
+      "pushedAt": "2026-12-15T11:04:00Z",
+      "stars": 483
     },
     "acasoq-web/bananav": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 40,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 41,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-26T06:30:15Z",
-      "stars": 372
+      "stars": 377
     },
     "adriaanboshoff/openmailclient": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -28,16 +28,16 @@
       "stars": 21
     },
     "agalwood/motrix": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 5228,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 5233,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
       "primaryLanguage": "TypeScript",
       "pushedAt": "2026-12-15T02:13:40Z",
-      "stars": 59656
+      "stars": 59698
     },
     "agechaos/ageskeleton": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
@@ -46,7 +46,7 @@
       "stars": 10
     },
     "akwiatkowski/crimsonland": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
@@ -55,7 +55,7 @@
       "stars": 0
     },
     "akwiatkowski/recoil-metal": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -64,34 +64,34 @@
       "stars": 0
     },
     "aliasfoxkde/firecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:09:48Z",
-      "stars": 42
+      "pushedAt": "2026-12-16T03:11:03Z",
+      "stars": 41
     },
     "alientechsoftware/notecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 74,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:02:56Z",
-      "stars": 465
+      "pushedAt": "2026-12-16T03:01:14Z",
+      "stars": 478
     },
     "alvillafm/libretoon": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T19:47:22Z",
-      "stars": 29
+      "stars": 30
     },
     "alyssaxuu/motionity": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 372,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -100,52 +100,52 @@
       "stars": 4164
     },
     "anefzaoui/misterdownloadmanager": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 2048,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 2065,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T01:18:53Z",
-      "stars": 24523
+      "pushedAt": "2026-12-15T15:58:00Z",
+      "stars": 24911
     },
     "apibim-com/beamcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "MPL-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-13T02:46:32Z",
+      "pushedAt": "2026-12-15T21:16:02Z",
       "stars": 31
     },
     "aprilnea/openlogi": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 1085,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 1092,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-15T03:29:07Z",
-      "stars": 27026
+      "stars": 27093
     },
     "artcraft-android/capcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 93,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-04T19:50:23Z",
-      "stars": 715
+      "stars": 719
     },
     "artcraft-android/filmcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 23,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-10-28T21:37:18Z",
-      "stars": 227
+      "stars": 229
     },
     "artcraft-android/gridcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 8,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -154,7 +154,7 @@
       "stars": 81
     },
     "artcraft-android/lightcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 33,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -163,43 +163,43 @@
       "stars": 329
     },
     "artcraft-android/pdfcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 60,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-10T18:24:26Z",
-      "stars": 637
+      "stars": 642
     },
     "artcraft-android/procraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 188,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 191,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T15:25:38Z",
-      "stars": 1540
+      "stars": 1549
     },
     "artcraft-android/wordcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 18,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 20,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-08T15:48:07Z",
-      "stars": 140
+      "stars": 141
     },
     "artis-98/inventcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 10,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-14T19:42:48Z",
-      "stars": 93
+      "pushedAt": "2026-12-15T19:50:25Z",
+      "stars": 94
     },
     "asad-albadi/pixelcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -208,25 +208,25 @@
       "stars": 30
     },
     "asyncfinn/rook": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 10,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-10T07:12:07Z",
-      "stars": 54
+      "stars": 56
     },
     "automattic/harper": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 918,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 924,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T22:35:52Z",
-      "stars": 18384
+      "pushedAt": "2026-12-16T01:12:29Z",
+      "stars": 18405
     },
     "babisque/photonforge": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -235,13 +235,13 @@
       "stars": 8
     },
     "beneaze/clubcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-04T23:18:10Z",
-      "stars": 75
+      "stars": 76
     },
     "bherbruck/solidcraft": {
       "fetchedAt": "2026-10-16T12:43:46Z",
@@ -253,7 +253,7 @@
       "stars": 2930
     },
     "bhimio1/musiccraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -262,25 +262,25 @@
       "stars": 42
     },
     "breezecad/breezecad": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 8,
       "isArchived": false,
       "licenseSpdx": "MPL-2.0",
       "primaryLanguage": "C++",
-      "pushedAt": "2026-12-14T18:26:14Z",
+      "pushedAt": "2026-12-15T20:29:58Z",
       "stars": 45
     },
     "btronquo/nootion": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 12,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 13,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-14T20:50:42Z",
-      "stars": 60
+      "pushedAt": "2026-12-15T20:58:41Z",
+      "stars": 62
     },
     "by183/cliprecorder": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": null,
@@ -289,7 +289,7 @@
       "stars": 4
     },
     "calla-ji/materialcreator": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -307,25 +307,25 @@
       "stars": 9
     },
     "chisomobanzi/serpentine3d": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 29,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-14T14:46:23Z",
-      "stars": 196
+      "pushedAt": "2026-12-15T14:36:14Z",
+      "stars": 197
     },
     "ciuntuc-bim-studio/lapin": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 59,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-14T20:35:49Z",
-      "stars": 219
+      "pushedAt": "2026-12-16T02:27:32Z",
+      "stars": 225
     },
     "classyapps2026/jumpstart3d": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -334,16 +334,16 @@
       "stars": 24
     },
     "cmspeedau/assetcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-11T11:06:28Z",
-      "stars": 14
+      "stars": 15
     },
     "cmspeedau/gamedepot": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -352,7 +352,7 @@
       "stars": 0
     },
     "cmspeedau/icraftmusic": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": null,
@@ -361,7 +361,7 @@
       "stars": 1
     },
     "cmspeedau/notecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -370,7 +370,7 @@
       "stars": 7
     },
     "cmspeedau/syncbox": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": null,
@@ -379,16 +379,16 @@
       "stars": 0
     },
     "contributionrich/narwhal3d": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 12,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T14:55:24Z",
-      "stars": 49
+      "pushedAt": "2026-12-15T13:33:35Z",
+      "stars": 50
     },
     "crisprintsstuff/oxybrush": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 6,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -397,7 +397,7 @@
       "stars": 54
     },
     "crisprintsstuff/oxypixel": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -406,7 +406,7 @@
       "stars": 8
     },
     "cristim/azteccraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": true,
       "licenseSpdx": "Apache-2.0",
@@ -415,43 +415,43 @@
       "stars": 39
     },
     "cutwire-studios/drift": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 237,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "C++",
-      "pushedAt": "2026-12-14T15:02:45Z",
-      "stars": 2618
+      "pushedAt": "2026-12-16T02:17:03Z",
+      "stars": 2624
     },
     "daijro/honeydew": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 71,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 73,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-01T23:42:27Z",
-      "stars": 253
+      "stars": 254
     },
     "daijro/openplayground": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 6,
       "isArchived": false,
       "licenseSpdx": null,
       "primaryLanguage": "JavaScript",
-      "pushedAt": "2026-12-15T03:59:03Z",
+      "pushedAt": "2026-12-16T03:03:30Z",
       "stars": 56
     },
     "daijro/paint.rs": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 11,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-20T13:24:29Z",
-      "stars": 62
+      "stars": 64
     },
     "danemadsen/nerthus": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -460,44 +460,44 @@
       "stars": 78
     },
     "danieldaeschle/rusty-teams": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 152,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 221,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T22:07:30Z",
-      "stars": 1232
+      "pushedAt": "2026-12-16T00:26:27Z",
+      "stars": 1940
     },
     "debpalash/voicestudio": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 14394,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 14459,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "Python",
       "pushedAt": "2026-12-14T17:46:50Z",
-      "stars": 128009
+      "stars": 128530
     },
     "deepfounder-ai/desigma": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 149,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T14:34:54Z",
-      "stars": 1369
+      "stars": 1372
     },
     "derpcatmusic/kontra": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 9,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T22:11:09Z",
+      "pushedAt": "2026-12-16T00:12:39Z",
       "stars": 93
     },
     "drop-oss/drop": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 58,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 57,
       "isArchived": false,
       "licenseSpdx": null,
       "primaryLanguage": "Vue",
@@ -505,7 +505,7 @@
       "stars": 787
     },
     "dslapelis/linuxmeeter": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 12,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -514,7 +514,7 @@
       "stars": 57
     },
     "egsk4/craftpulse": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -523,7 +523,7 @@
       "stars": 8
     },
     "ekarinlb/e-journal": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -541,22 +541,22 @@
       "stars": 327
     },
     "el-j/encodercraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T11:16:00Z",
-      "stars": 7
+      "stars": 6
     },
     "emmertex/chromaforge": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 23,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:43:44Z",
-      "stars": 195
+      "pushedAt": "2026-12-16T02:39:04Z",
+      "stars": 197
     },
     "emmertex/lightcraft-classic": {
       "fetchedAt": "2026-11-01T14:30:04Z",
@@ -577,16 +577,16 @@
       "stars": 6
     },
     "epell-development/radiomaster": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 5,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-12T10:41:18Z",
+      "pushedAt": "2026-12-15T10:34:55Z",
       "stars": 24
     },
     "erkinalp/anticensor": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -595,7 +595,7 @@
       "stars": 1
     },
     "erkinalp/precall": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "GPL-2.0",
@@ -604,7 +604,7 @@
       "stars": 3
     },
     "erythrofr/clothcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 13,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -613,7 +613,7 @@
       "stars": 100
     },
     "exonerv-pec/exomyth": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -622,17 +622,17 @@
       "stars": 8
     },
     "fabox-os/picasso-suite": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 11,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-03T13:59:57Z",
-      "stars": 94
+      "stars": 97
     },
     "fabox-os/pro-wave": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 40,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 39,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
@@ -640,25 +640,25 @@
       "stars": 382
     },
     "fabox-os/senthym": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 12,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 13,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-10T15:05:42Z",
-      "stars": 26
+      "stars": 28
     },
     "fdos/kernel": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 186,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 187,
       "isArchived": false,
       "licenseSpdx": "GPL-2.0",
       "primaryLanguage": "C",
-      "pushedAt": "2026-12-15T03:21:48Z",
+      "pushedAt": "2026-12-16T02:06:10Z",
       "stars": 1076
     },
     "felzow47/modelcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": null,
@@ -667,7 +667,7 @@
       "stars": 10
     },
     "filmsickmystery/wordcraft-android-touch": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -676,16 +676,16 @@
       "stars": 0
     },
     "flare-animate/flare": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 38,
       "isArchived": false,
       "licenseSpdx": "BSD-3-Clause",
       "primaryLanguage": "C++",
-      "pushedAt": "2026-12-14T13:01:09Z",
-      "stars": 231
+      "pushedAt": "2026-12-15T20:03:50Z",
+      "stars": 232
     },
     "flawlesscode254/tubeglass": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -703,16 +703,16 @@
       "stars": 10634
     },
     "fmastro/woodsketch": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 13,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T02:03:30Z",
+      "pushedAt": "2026-12-15T23:06:13Z",
       "stars": 40
     },
     "formsmith746/sketchforge-3d": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 132,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -721,7 +721,7 @@
       "stars": 1208
     },
     "formsmith746/sketchforge-pcb": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -730,22 +730,22 @@
       "stars": 11
     },
     "francisreboucas/constructcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 72,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T18:38:48Z",
-      "stars": 338
+      "pushedAt": "2026-12-15T15:30:39Z",
+      "stars": 341
     },
     "freewright-dev/filecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 8,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-13T03:52:22Z",
-      "stars": 28
+      "stars": 29
     },
     "fressmeigasu/inventcraft": {
       "fetchedAt": "2026-10-16T12:43:46Z",
@@ -757,7 +757,7 @@
       "stars": 0
     },
     "gavindi/lookout": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -766,12 +766,12 @@
       "stars": 75
     },
     "gavindi/mtsync": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "GPL-2.0",
       "primaryLanguage": "C++",
-      "pushedAt": "2026-11-04T22:07:07Z",
+      "pushedAt": "2026-12-15T23:47:46Z",
       "stars": 30
     },
     "generalchad/markupcraft": {
@@ -784,7 +784,7 @@
       "stars": 0
     },
     "getcadcraft/bimcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 46,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -793,7 +793,7 @@
       "stars": 239
     },
     "getcadcraft/cadcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 20,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -802,7 +802,7 @@
       "stars": 82
     },
     "getcadcraft/civilcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 21,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -811,7 +811,7 @@
       "stars": 60
     },
     "getcadcraft/detailcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 21,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -820,7 +820,7 @@
       "stars": 62
     },
     "getcadcraft/markupcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 13,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -829,7 +829,7 @@
       "stars": 28
     },
     "getcadcraft/modelcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 21,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -838,7 +838,7 @@
       "stars": 55
     },
     "getcadcraft/partcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 14,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -847,7 +847,7 @@
       "stars": 47
     },
     "getcadcraft/takeoffcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 15,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -856,16 +856,16 @@
       "stars": 31
     },
     "githuhl/corinzia": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T20:13:21Z",
+      "pushedAt": "2026-12-15T05:32:40Z",
       "stars": 15
     },
     "goodappsstore/rsedit": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -874,7 +874,7 @@
       "stars": 18
     },
     "grahamsz/rolltop": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": null,
@@ -883,25 +883,25 @@
       "stars": 53
     },
     "graphiteeditor/graphite": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 1366,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 1372,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:13:59Z",
-      "stars": 28239
+      "pushedAt": "2026-12-16T02:43:28Z",
+      "stars": 28254
     },
     "hakanseven12/opencadstudio": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 597,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 598,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:40:59Z",
-      "stars": 4594
+      "pushedAt": "2026-12-16T01:55:29Z",
+      "stars": 4610
     },
     "hasanmajid/open-note": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -910,7 +910,7 @@
       "stars": 9
     },
     "hazielcampos/trazo": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -919,22 +919,22 @@
       "stars": 20
     },
     "henmedia/layerling": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 145,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 148,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-15T00:13:39Z",
-      "stars": 622
+      "pushedAt": "2026-12-15T23:29:02Z",
+      "stars": 627
     },
     "hew3d/hew": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 47,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T02:00:24Z",
-      "stars": 319
+      "pushedAt": "2026-12-15T22:39:01Z",
+      "stars": 320
     },
     "hikarucorporation/hikaru-openlive": {
       "fetchedAt": "2026-11-30T20:30:14Z",
@@ -946,7 +946,7 @@
       "stars": 58
     },
     "hlophlopgaming/draugrtime": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -955,7 +955,7 @@
       "stars": 11
     },
     "hlophlopgaming/mothref": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -964,21 +964,21 @@
       "stars": 11
     },
     "hungry-detective/downloadcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 34,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T01:09:58Z",
-      "stars": 207
+      "stars": 208
     },
     "ifpintac/tequila": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 5,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:35:35Z",
+      "pushedAt": "2026-12-15T13:48:09Z",
       "stars": 33
     },
     "igtoth/tracedraw": {
@@ -991,7 +991,7 @@
       "stars": 283
     },
     "ingelibre/ingecad": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 40,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -1000,52 +1000,52 @@
       "stars": 186
     },
     "ingelibre/ingetrazo": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 291,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Python",
       "pushedAt": "2026-12-10T01:35:46Z",
-      "stars": 1760
+      "stars": 1762
     },
     "ipedrax/bimcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 251,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 253,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T23:41:24Z",
-      "stars": 1419
+      "pushedAt": "2026-12-15T20:20:16Z",
+      "stars": 1432
     },
     "islandmed/sculptforge": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 112,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 113,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "C++",
-      "pushedAt": "2026-12-15T03:50:49Z",
+      "pushedAt": "2026-12-16T02:43:55Z",
       "stars": 874
     },
     "itsalphaneon/lemon-studio": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 184,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 185,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-11T20:39:14Z",
-      "stars": 1186
+      "stars": 1189
     },
     "jackuait/blok": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-15T03:01:25Z",
+      "pushedAt": "2026-12-15T23:57:06Z",
       "stars": 70
     },
     "javy-fernandez/datacraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 10,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1054,44 +1054,44 @@
       "stars": 76
     },
     "javy-fernandez/dotcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-11-28T13:34:46Z",
-      "stars": 37
+      "stars": 38
     },
     "jennraeross/prosecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "TypeScript",
       "pushedAt": "2026-12-02T22:16:04Z",
-      "stars": 38
+      "stars": 40
     },
     "jpzk/opensidian": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 44,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 45,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:45:11Z",
-      "stars": 485
+      "pushedAt": "2026-12-15T20:37:33Z",
+      "stars": 489
     },
     "jub0t/concat": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 3386,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 3395,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-13T22:28:40Z",
-      "stars": 27426
+      "pushedAt": "2026-12-16T01:48:46Z",
+      "stars": 27566
     },
     "jxck-s/dashcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 12,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 13,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
@@ -1099,13 +1099,13 @@
       "stars": 60
     },
     "kbarni/albumcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 5,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 6,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T15:55:38Z",
-      "stars": 118
+      "pushedAt": "2026-12-15T14:15:09Z",
+      "stars": 128
     },
     "kingbenoitbrice-fun/creabim": {
       "fetchedAt": "2026-11-10T15:46:17Z",
@@ -1126,7 +1126,7 @@
       "stars": 7
     },
     "kobaltgit/statcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1135,7 +1135,7 @@
       "stars": 71
     },
     "kostyk348/capsulecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1144,7 +1144,7 @@
       "stars": 39
     },
     "kostyk348/mbscada-rs": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1153,43 +1153,43 @@
       "stars": 10
     },
     "l0ng-ai/openidea": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 1436,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 1455,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-15T03:46:44Z",
-      "stars": 14782
+      "pushedAt": "2026-12-16T03:11:09Z",
+      "stars": 14974
     },
     "leag1234/elixiroffice": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 42,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "JavaScript",
-      "pushedAt": "2026-12-14T19:57:52Z",
-      "stars": 1004
+      "pushedAt": "2026-12-15T09:29:30Z",
+      "stars": 1007
     },
     "lfnovo/open-notebook": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 4937,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 4940,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "TypeScript",
       "pushedAt": "2026-12-13T21:42:19Z",
-      "stars": 42884
+      "stars": 42922
     },
     "libernt/libernt": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 201,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 207,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "C",
-      "pushedAt": "2026-12-15T02:44:35Z",
-      "stars": 2988
+      "pushedAt": "2026-12-16T02:58:43Z",
+      "stars": 3006
     },
     "lork-fork/roidery": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1198,7 +1198,7 @@
       "stars": 20
     },
     "lxistired/ledger-reborn": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 13,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1207,7 +1207,7 @@
       "stars": 62
     },
     "lyraedan/substancecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1216,7 +1216,7 @@
       "stars": 24
     },
     "magigun/sue": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
@@ -1225,16 +1225,16 @@
       "stars": 48
     },
     "makeplane/plane": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 6742,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 6745,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-14T16:51:32Z",
-      "stars": 64240
+      "pushedAt": "2026-12-15T19:50:58Z",
+      "stars": 64286
     },
     "marshallnickolauson/screencraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 11,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1243,16 +1243,16 @@
       "stars": 63
     },
     "materializr-cad/materializr": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 56,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "C++",
-      "pushedAt": "2026-12-14T19:38:26Z",
+      "pushedAt": "2026-12-16T01:25:44Z",
       "stars": 468
     },
     "mateusrdp/oxiguitar": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -1261,16 +1261,16 @@
       "stars": 42
     },
     "maxrave-dev/simpmusic": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 877,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 885,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Kotlin",
-      "pushedAt": "2026-12-14T17:12:06Z",
-      "stars": 14727
+      "pushedAt": "2026-12-15T13:28:20Z",
+      "stars": 14774
     },
     "megathelegend/crafthub": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1288,7 +1288,7 @@
       "stars": 21
     },
     "minnowo/itamiiru": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -1297,7 +1297,7 @@
       "stars": 4
     },
     "mirvoxtm/minnamate": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": null,
@@ -1306,7 +1306,7 @@
       "stars": 26
     },
     "misterdiagram/misterdiagram": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1315,13 +1315,13 @@
       "stars": 36
     },
     "mitcad/mitcad": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 65,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 66,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-13T15:58:14Z",
-      "stars": 804
+      "pushedAt": "2026-12-15T14:58:16Z",
+      "stars": 811
     },
     "mmuminovic/craftcrew": {
       "fetchedAt": "2026-10-17T11:44:53Z",
@@ -1333,34 +1333,34 @@
       "stars": 1
     },
     "monkeysaint/mailcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-10-31T02:35:36Z",
-      "stars": 63
+      "stars": 64
     },
     "morte2437/photocraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 14,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-07T04:00:30Z",
-      "stars": 152
+      "stars": 154
     },
     "mostafaxs1/artcraft-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 123,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 125,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:20:03Z",
-      "stars": 1373
+      "pushedAt": "2026-12-16T03:04:23Z",
+      "stars": 1379
     },
     "mourty/weir": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -1369,7 +1369,7 @@
       "stars": 23
     },
     "musacad/musacad": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": false,
       "licenseSpdx": "LGPL-3.0",
@@ -1378,7 +1378,7 @@
       "stars": 44
     },
     "mypenc/wordcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1387,7 +1387,7 @@
       "stars": 8
     },
     "n-delic/kadar": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -1396,7 +1396,7 @@
       "stars": 10
     },
     "nanox333/clipcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1405,16 +1405,16 @@
       "stars": 7
     },
     "negurvulkan/kizamubeam": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 23,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-14T20:04:29Z",
+      "pushedAt": "2026-12-15T22:04:04Z",
       "stars": 68
     },
     "next2d/tool.next2d.app": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 12,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1423,7 +1423,7 @@
       "stars": 44
     },
     "nibrasaz7/matcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 5,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1432,7 +1432,7 @@
       "stars": 32
     },
     "nibrasaz7/reportcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1441,7 +1441,7 @@
       "stars": 7
     },
     "nibrasaz7/sadacraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1450,7 +1450,7 @@
       "stars": 2
     },
     "nibrasaz7/simcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1459,7 +1459,7 @@
       "stars": 5
     },
     "nibrasaz7/warraqcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1468,70 +1468,70 @@
       "stars": 5
     },
     "nojuannobody/scriptcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 5,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-03T21:26:46Z",
-      "stars": 49
+      "stars": 54
     },
     "objective-see/lulu": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 647,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Objective-C",
       "pushedAt": "2026-12-04T06:26:42Z",
-      "stars": 13867
+      "stars": 13877
     },
     "occupysaas/salescompel": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 68,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 69,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Go",
-      "pushedAt": "2026-12-15T03:44:08Z",
+      "pushedAt": "2026-12-15T13:21:19Z",
       "stars": 682
     },
     "occupysaas/zeroauthy": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 62,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 63,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Go",
-      "pushedAt": "2026-12-15T03:55:24Z",
-      "stars": 740
+      "pushedAt": "2026-12-16T01:51:10Z",
+      "stars": 742
     },
     "onlyoffice/desktopeditors": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 598,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": null,
       "pushedAt": "2026-11-13T11:50:06Z",
-      "stars": 5934
+      "stars": 5943
     },
     "opencut-app/opencut": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 10097,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 10101,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "TypeScript",
       "pushedAt": "2026-09-24T09:24:44Z",
-      "stars": 100477
+      "stars": 100527
     },
     "opengeos/rustgis": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 506,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 509,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:51:20Z",
-      "stars": 3334
+      "pushedAt": "2026-12-16T03:08:54Z",
+      "stars": 3341
     },
     "pascaldisse/hexe": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": null,
@@ -1540,16 +1540,16 @@
       "stars": 14
     },
     "petru101/ferret": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-04T01:24:59Z",
-      "stars": 6
+      "stars": 7
     },
     "phalcode/gamevault-backend": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 40,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
@@ -1576,7 +1576,7 @@
       "stars": 3
     },
     "pijellypin/materialcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 9,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1585,7 +1585,7 @@
       "stars": 74
     },
     "pireel/pireel": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 141,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -1594,34 +1594,34 @@
       "stars": 1581
     },
     "pranavo72bex/easy-download-manager": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-13T04:57:05Z",
-      "stars": 34
+      "pushedAt": "2026-12-15T10:43:11Z",
+      "stars": 35
     },
     "psychronic-games/rpgreactor": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 16,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
       "primaryLanguage": "JavaScript",
       "pushedAt": "2026-12-14T01:22:52Z",
-      "stars": 69
+      "stars": 70
     },
     "qymis-tech/qymcad": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 76,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-11T22:05:44Z",
-      "stars": 982
+      "stars": 981
     },
     "rafaelmendes1407/crabcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1630,7 +1630,7 @@
       "stars": 22
     },
     "raisulsohan/lazymaplayers-effectcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1639,7 +1639,7 @@
       "stars": 7
     },
     "rallegretti/plancraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 10,
       "isArchived": false,
       "licenseSpdx": "CC0-1.0",
@@ -1648,13 +1648,13 @@
       "stars": 89
     },
     "rational-boxes/bim_riviera": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-12T20:10:55Z",
-      "stars": 21
+      "pushedAt": "2026-12-15T18:55:37Z",
+      "stars": 22
     },
     "rational-boxes/nodesk_reviera": {
       "fetchedAt": "2026-11-08T14:30:48Z",
@@ -1666,16 +1666,16 @@
       "stars": 13
     },
     "ravynsoft/ravynos": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 254,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 253,
       "isArchived": false,
       "licenseSpdx": null,
       "primaryLanguage": "C",
       "pushedAt": "2026-09-06T21:02:41Z",
-      "stars": 7121
+      "stars": 7122
     },
     "rbr48/sotto": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -1684,16 +1684,16 @@
       "stars": 10
     },
     "reactos/reactos": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 2405,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 2406,
       "isArchived": false,
       "licenseSpdx": "GPL-2.0",
       "primaryLanguage": "C",
-      "pushedAt": "2026-12-14T11:00:15Z",
-      "stars": 18685
+      "pushedAt": "2026-12-15T14:56:58Z",
+      "stars": 18690
     },
     "realhartlmax/open-stop-motion-studio": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -1702,7 +1702,7 @@
       "stars": 9
     },
     "realrules/royal-tasks": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1711,7 +1711,7 @@
       "stars": 9
     },
     "replicraft/paintcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1720,25 +1720,25 @@
       "stars": 36
     },
     "replicraft/remade": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 38,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-13T23:07:29Z",
-      "stars": 297
+      "pushedAt": "2026-12-15T04:02:22Z",
+      "stars": 300
     },
     "rmellis/open-publisher": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 4,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 5,
       "isArchived": false,
       "licenseSpdx": "GPL-2.0",
       "primaryLanguage": "JavaScript",
-      "pushedAt": "2026-12-14T22:21:56Z",
+      "pushedAt": "2026-12-15T09:43:01Z",
       "stars": 55
     },
     "rx-7-gtc/inca": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 9,
       "isArchived": false,
       "licenseSpdx": null,
@@ -1747,34 +1747,34 @@
       "stars": 62
     },
     "sawhorse3d/sawhorse": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 44,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T23:51:11Z",
-      "stars": 334
+      "stars": 336
     },
     "shaongitbd/doory": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 322,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 323,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
       "primaryLanguage": "TypeScript",
       "pushedAt": "2026-12-06T12:40:26Z",
-      "stars": 3218
+      "stars": 3229
     },
     "shardulvs/xnotes-android": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 110,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 109,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "C",
       "pushedAt": "2026-12-05T13:24:56Z",
-      "stars": 549
+      "stars": 552
     },
     "sirmmo/craft-vba": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -1801,25 +1801,25 @@
       "stars": 3
     },
     "slyim/papercraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-10-31T18:25:28Z",
-      "stars": 17
+      "stars": 18
     },
     "smyrgeorge/artcraft-toolbox": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T10:50:53Z",
+      "pushedAt": "2026-12-15T08:46:36Z",
       "stars": 44
     },
     "soof-golan/anicraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 5,
       "isArchived": false,
       "licenseSpdx": "BSD-3-Clause",
@@ -1828,7 +1828,7 @@
       "stars": 10
     },
     "soulspin/mixstudio": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 6,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -1837,31 +1837,31 @@
       "stars": 14
     },
     "splitshotz/vice": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 51,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 52,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Python",
       "pushedAt": "2026-12-14T22:30:58Z",
-      "stars": 399
+      "stars": 401
     },
     "stitchfoundry/laserfoundry": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-12T23:12:06Z",
+      "pushedAt": "2026-12-15T17:07:33Z",
       "stars": 18
     },
     "stitchfoundry/stitchfoundry": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 6,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T23:05:16Z",
-      "stars": 27
+      "pushedAt": "2026-12-15T11:08:06Z",
+      "stars": 28
     },
     "stitchwright/laserfoundry": {
       "fetchedAt": "2026-11-08T14:30:48Z",
@@ -1891,175 +1891,175 @@
       "stars": 17
     },
     "stoatchat/stoatchat": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 412,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:06:30Z",
-      "stars": 3518
+      "pushedAt": "2026-12-15T07:56:36Z",
+      "stars": 3522
     },
     "storytold/anicraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 275,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 279,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-15T00:58:18Z",
-      "stars": 669
+      "stars": 675
     },
     "storytold/cadcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 3696,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 3706,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:47:43Z",
-      "stars": 9024
+      "pushedAt": "2026-12-16T02:24:00Z",
+      "stars": 9046
     },
     "storytold/craft-launcher": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 1646,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 1650,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:26:11Z",
-      "stars": 6075
+      "pushedAt": "2026-12-15T19:38:08Z",
+      "stars": 6090
     },
     "storytold/deckcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 2949,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 2954,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T02:48:41Z",
-      "stars": 5179
+      "pushedAt": "2026-12-16T03:07:54Z",
+      "stars": 5186
     },
     "storytold/designcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 3730,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 3736,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:04:32Z",
-      "stars": 5578
+      "pushedAt": "2026-12-16T02:04:04Z",
+      "stars": 5584
     },
     "storytold/effectcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 4854,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 4863,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:32:26Z",
-      "stars": 9865
+      "pushedAt": "2026-12-16T01:24:21Z",
+      "stars": 9888
     },
     "storytold/figcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 2120,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 2123,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:58:12Z",
-      "stars": 6027
+      "pushedAt": "2026-12-16T02:25:31Z",
+      "stars": 6048
     },
     "storytold/filmcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 7869,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 7888,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:45:59Z",
-      "stars": 19932
+      "pushedAt": "2026-12-16T02:47:54Z",
+      "stars": 19969
     },
     "storytold/gridcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 3770,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 3777,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:58:47Z",
-      "stars": 8190
+      "pushedAt": "2026-12-15T15:20:42Z",
+      "stars": 8202
     },
     "storytold/lightcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 6352,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 6361,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:47:30Z",
-      "stars": 17006
+      "pushedAt": "2026-12-16T02:45:55Z",
+      "stars": 17030
     },
     "storytold/materialcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 282,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 283,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:58:59Z",
-      "stars": 560
+      "pushedAt": "2026-12-16T03:04:02Z",
+      "stars": 564
     },
     "storytold/pdfcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 8060,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 8077,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:56:06Z",
-      "stars": 23302
+      "pushedAt": "2026-12-16T02:48:28Z",
+      "stars": 23445
     },
     "storytold/photocraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 14699,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 14716,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:57:36Z",
-      "stars": 84549
+      "pushedAt": "2026-12-16T02:54:01Z",
+      "stars": 84685
     },
     "storytold/soundcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 2749,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 2755,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:22:45Z",
-      "stars": 4800
+      "pushedAt": "2026-12-15T22:33:16Z",
+      "stars": 4809
     },
     "storytold/texturecraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 372,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 374,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T00:59:12Z",
-      "stars": 898
+      "pushedAt": "2026-12-16T01:20:26Z",
+      "stars": 903
     },
     "storytold/vectorcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 5862,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 5872,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:48:49Z",
-      "stars": 12555
+      "pushedAt": "2026-12-16T03:10:14Z",
+      "stars": 12574
     },
     "storytold/wordcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 5349,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 5362,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:47:21Z",
-      "stars": 19324
+      "pushedAt": "2026-12-16T02:29:48Z",
+      "stars": 19361
     },
     "suhina-daw/suhina-daw": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 30,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T04:38:40Z",
-      "stars": 168
+      "pushedAt": "2026-12-16T00:57:33Z",
+      "stars": 169
     },
     "surfrpt1/procraft": {
       "fetchedAt": "2026-11-08T14:30:48Z",
@@ -2071,7 +2071,7 @@
       "stars": 99
     },
     "surfrpt1/procraft-old": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 7,
       "isArchived": true,
       "licenseSpdx": "MIT",
@@ -2080,34 +2080,34 @@
       "stars": 104
     },
     "tangency-labs/fieldcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 156,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 158,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:18:37Z",
-      "stars": 1029
+      "pushedAt": "2026-12-16T02:48:08Z",
+      "stars": 1033
     },
     "tangency-labs/pcbcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 75,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 78,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T02:34:59Z",
-      "stars": 331
+      "pushedAt": "2026-12-16T02:36:38Z",
+      "stars": 338
     },
     "tangency-labs/solidcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 3131,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 3160,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T03:53:12Z",
-      "stars": 21589
+      "pushedAt": "2026-12-16T02:54:17Z",
+      "stars": 21765
     },
     "tecno14/shelled": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 9,
       "isArchived": false,
       "licenseSpdx": null,
@@ -2116,7 +2116,7 @@
       "stars": 42
     },
     "therichronicles/earthcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 9,
       "isArchived": false,
       "licenseSpdx": "MIT",
@@ -2125,35 +2125,35 @@
       "stars": 82
     },
     "tracedraw/tracedraw": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 154,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 155,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-15T04:00:19Z",
-      "stars": 1174
+      "pushedAt": "2026-12-16T02:43:50Z",
+      "stars": 1195
     },
     "tw93/mole": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 2852,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 2859,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
       "primaryLanguage": "Shell",
-      "pushedAt": "2026-12-15T02:54:14Z",
-      "stars": 78152
+      "pushedAt": "2026-12-16T00:04:08Z",
+      "stars": 78229
     },
     "ucs-care-group/mailcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 315,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 316,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
-      "pushedAt": "2026-12-14T17:18:45Z",
-      "stars": 1182
+      "pushedAt": "2026-12-15T13:13:41Z",
+      "stars": 1194
     },
     "ucs-care-group/metriccraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 11,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 12,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
@@ -2161,16 +2161,16 @@
       "stars": 61
     },
     "ucs-care-group/projectcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 15,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 17,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-10T08:44:00Z",
-      "stars": 99
+      "stars": 100
     },
     "vbasky/craft-icons": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
@@ -2179,7 +2179,7 @@
       "stars": 1
     },
     "vibedarling/darling": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 8,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -2188,7 +2188,7 @@
       "stars": 37
     },
     "vineetpadia/openrevu": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
@@ -2197,7 +2197,7 @@
       "stars": 15
     },
     "wdunn001/lasercraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 1,
       "isArchived": false,
       "licenseSpdx": null,
@@ -2206,16 +2206,16 @@
       "stars": 6
     },
     "webadderallorg/recordly": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
-      "forks": 3210,
+      "fetchedAt": "2026-12-16T03:11:20Z",
+      "forks": 3211,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-15T02:47:50Z",
-      "stars": 38424
+      "pushedAt": "2026-12-16T02:43:15Z",
+      "stars": 38463
     },
     "wr3nch98dev/ledgercraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 3,
       "isArchived": false,
       "licenseSpdx": "NOASSERTION",
@@ -2224,7 +2224,7 @@
       "stars": 22
     },
     "yalkouassi/humanmotioncraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -2233,7 +2233,7 @@
       "stars": 16
     },
     "ysnx64523/ribbon-file-manager": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
@@ -2242,25 +2242,25 @@
       "stars": 6
     },
     "zidan44/downloadcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 2,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-15T00:09:41Z",
-      "stars": 20
+      "stars": 21
     },
     "zidan44/mailcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 61,
       "isArchived": false,
       "licenseSpdx": "Apache-2.0",
       "primaryLanguage": "Rust",
       "pushedAt": "2026-12-14T06:42:28Z",
-      "stars": 302
+      "stars": 307
     },
     "zlotny/fluidity-vpn": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "0BSD",
@@ -2269,7 +2269,7 @@
       "stars": 7
     },
     "zoltanf/extrudo": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 19,
       "isArchived": false,
       "licenseSpdx": "GPL-3.0",
@@ -2278,16 +2278,16 @@
       "stars": 182
     },
     "zombeatz/zomello": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 4,
       "isArchived": false,
       "licenseSpdx": "MIT",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-14T09:07:24Z",
-      "stars": 21
+      "pushedAt": "2026-12-15T08:47:02Z",
+      "stars": 22
     },
     "zoniumgames/kickcraft": {
-      "fetchedAt": "2026-12-15T04:02:10Z",
+      "fetchedAt": "2026-12-16T03:11:20Z",
       "forks": 0,
       "isArchived": false,
       "licenseSpdx": "AGPL-3.0",
