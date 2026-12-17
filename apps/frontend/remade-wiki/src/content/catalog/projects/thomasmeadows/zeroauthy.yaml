@@ -1,4 +1,4 @@
-# Scope, compatibility and the clean-room process are maintainer-reported in the repository (README, CLEAN_ROOM.md, docs/compat/).
+# Scope, compatibility and the clean-room process are maintainer-reported in the repository (README, CLEAN_ROOM.md, docs/compatibility.md, FEATURES.md).
 slug: zeroauthy
 name: zeroauthy
 authors: [thomasmeadows]
@@ -6,14 +6,14 @@ repository: https://github.com/occupysaas/zeroauthy
 originals: [auth0]
 category: developer-tools
 languages: [Go, TypeScript]
-platforms: [Linux, macOS, Windows]
-status: alpha
-compatibility: partial
-summary: "An Auth0-style identity server targeting existing SDKs, authorization flows and token-based authentication."
-description: An independently developed identity server targeting Auth0's Authentication API and existing Auth0 SDK workflows. Implements authorization code with PKCE, rotating refresh tokens, client credentials, password and device grants, pushed authorization requests, consent and logout. Provides hosted database logins, custom-database connections, application-management endpoints and an admin console, with SQLite, PostgreSQL, MySQL or plugin storage.
+platforms: [Linux, macOS]
+status: beta
+compatibility: high
+summary: "A self-hostable identity server that speaks Auth0's Authentication and Management APIs for existing SDKs and tools."
+description: An independently developed identity server targeting Auth0's Authentication and Management APIs, so existing Auth0 SDKs and tools can work unchanged. Provides Universal Login, MFA, passkeys, passwordless, social and enterprise connections, Actions, organizations, SCIM and an admin console, with SQLite, PostgreSQL, MySQL or plugin storage. Can also run as a local Auth0 stand-in for tests.
 license: Apache-2.0
 docs: https://github.com/occupysaas/zeroauthy/blob/main/docs/compatibility.md
-limitations: Auth0 parity and platform support remain partial and maintainer-reported. API behavior varies by endpoint, SDK and connection; some cases have only upstream tests. OpenID Foundation certification covers the Basic, Config and Form Post OP profiles at commit 38b4229, not all Auth0 features. WebAuthn/passkeys, SAML and enterprise-directory support remain incomplete.
+limitations: Version 1.0 is a release-candidate early preview. Guardian push and Duo MFA, implicit and hybrid flows, Classic Login, some SAML bindings and Early Access Management API routes are unsupported; some settings are stored only. OpenID Foundation certification covers the Basic, Config and Form Post OP profiles, not all Auth0 features. Parity claims are maintainer-reported.
 screenshots:
   - src: https://raw.githubusercontent.com/occupysaas/zeroauthy/main/docs/pics/console-applications.png
     alt: "zeroauthy: administration console with application records."
