@@ -5,6 +5,7 @@ import type { APIContext } from "astro";
 export async function GET(context: APIContext) {
 	const projects = await getCollection("projects");
 	const tools = await getCollection("tools");
+	const site = context.site ?? new URL("https://remade.wiki");
 
 	const items = [
 		...projects.map((project) => ({
@@ -23,7 +24,7 @@ export async function GET(context: APIContext) {
 		title: "Remade",
 		description:
 			"Discover independently developed software reimplementations. Everything can be remade.",
-		site: context.site!,
+		site,
 		items,
 	});
 }
