@@ -1,0 +1,15 @@
+slug: openidea-toolbox
+name: OpenIDEA Toolbox
+authors: [chrisoprea]
+repository: https://github.com/chrisoprea/openidea-toolbox
+originals: [jetbrains-toolbox]
+category: developer-tools
+languages: [Rust, TypeScript]
+platforms: [macOS, Windows, Linux]
+status: experimental
+compatibility: partial
+license: Apache-2.0
+summary: "A tray app to find, launch and update IDEs and open recent projects, in the style of JetBrains Toolbox."
+description: A system-tray app that follows the JetBrains Toolbox App workflow for the OpenIDEA, DataCraft, DotCraft and CrabCraft IDEs. Finds installed versions, launches them, and installs updates after signature or checksum checks. Keeps a list of local, WSL and remote projects with recent-project import, search and favorites. Products are defined as JSON manifests.
+docs: https://github.com/chrisoprea/openidea-toolbox#readme
+limitations: Manages only the four products above, not JetBrains IDEs, and has no JetBrains account features. Updates depend on each product's release assets. On Linux, self-update works only in the AppImage build, and the tray icon needs AppIndicator support.
