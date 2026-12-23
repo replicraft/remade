@@ -1,0 +1,17 @@
+slug: truedraft-cad
+name: TrueDraft CAD
+authors: [truedraftcad]
+repository: https://github.com/truedraftcad/truedraft-cad
+mirrors: [https://gitlab.com/truedraftcad/truedraft-cad]
+browser_url: https://www.truedraftcad.com/studio
+originals: [chief-architect, autodesk-autocad]
+category: engineering
+languages: [TypeScript, Svelte]
+platforms: [Web]
+status: stable
+compatibility: partial
+summary: "Open-source browser 2D/3D architectural floor plan CAD studio with DXF R12, 3D-printable STL/OBJ/GLB, and blueprint PDF export."
+description: Open-source browser-based 2D and 3D floor plan drafting studio built with SvelteKit, TypeScript, and Three.js. Supports metric and imperial snap grids, parametric walls, doors, windows, stairs, roofs, live material takeoffs, DXF R12 import/export, 3D extrusion to STL/OBJ/GLB, and scaled ANSI/ARCH blueprint PDF sheets.
+license: AGPL-3.0
+website: https://www.truedraftcad.com
+limitations: Focused on conceptual residential and commercial floor plan drafting rather than full DWG/BIM authoring or licensed structural engineering. Native DWG binary files are not supported; DXF R12 import/export is provided instead.
