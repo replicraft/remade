@@ -2,8 +2,8 @@
 slug: creabim
 name: CreaBIM
 authors:
-- kingbenoitbrice-fun
-repository: https://github.com/kingbenoitbrice-fun/CreaBIM
+- Regis Benoit Brice Nde Tene
+repository: https://github.com/chopinregis/CreaBIM
 originals:
 - autodesk-revit
 category: engineering
@@ -15,13 +15,17 @@ platforms:
 - macOS
 status: experimental
 compatibility: partial
-summary: BIM modeling with coordinated building geometry, live drawing views, sheets and IFC exchange.
-description: A Rust BIM application targeting Revit-like building authoring and coordinated documentation, with Blender-style direct modeling controls. Keeps building elements, views and sheets linked to one model, with architectural components, dimensions, schedules, generated sections/elevations and native IFC exchange. Stores project and edit history in its own SQLite-based format.
+summary: A free, open-source BIM modeller for architects.
+description: A free, open-source BIM modeller for architects. Model your building in 3D, and its plans, sections, elevations, sheets, schedules, quantities and IFC follow on their own: always in step, on your own computer, with no subscription. 
 license: GPL-3.0-or-later
-docs: https://github.com/kingbenoitbrice-fun/CreaBIM#readme
-limitations: Phase 1 software, explicitly not ready for real projects. Native Revit RVT/RFA and add-in compatibility are not established; exchange uses IFC. Some geometry, architectural and documentation workflows remain incomplete. Source-build/platform claims do not imply production-ready installers.
+docs: https://github.com/chopinregis/CreaBIM/tree/main?tab=readme-ov-file
+limitations: Status: 1.2. Ready to explore, not yet for production work. The whole path works, from the site survey to permit sheets and IFC. Some parts are young: IFC export of some elements, Blender exchange and DXF. Everything that doesn't work yet is listed in docs/KNOWN_GAPS.md.
 screenshots:
-- src: https://raw.githubusercontent.com/kingbenoitbrice-fun/CreaBIM/0e5ed4678c425bd06c65741a85f891dedbc8b96c/docs/screenshot.png
+- src: https://github.com/chopinregis/CreaBIM/blob/main/docs/screenshot.png
   alt: CreaBIM application workspace from the project documentation.
-- src: https://raw.githubusercontent.com/kingbenoitbrice-fun/CreaBIM/0e5ed4678c425bd06c65741a85f891dedbc8b96c/docs/screenshot-sheet.png
-  alt: CreaBIM application workspace from the project documentation.
+- src: https://github.com/chopinregis/CreaBIM/blob/main/docs/readme/plan-ground-floor.png
+  alt: A floorplan of the ground floor of a small house.
+- src: https://github.com/chopinregis/CreaBIM/blob/main/docs/readme/profile-view.png
+  alt: A side profile view of an I-section from within the interface.
+- src: https://github.com/chopinregis/CreaBIM/blob/main/docs/screenshot-sheet.png
+  alt: A 3d render of a sample house, Maple Lane House.
