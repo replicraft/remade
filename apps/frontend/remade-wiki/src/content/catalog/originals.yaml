@@ -325,6 +325,12 @@
   name: Evernote
   url: https://evernote.com/
   category: productivity
+- slug: skitch
+  vendor: evernote
+  name: Skitch
+  url: https://apps.apple.com/us/app/skitch-snap-mark-up-share/id425955336
+  category: productivity
+  aliases: [Evernote Skitch]
 - slug: microsoft-onenote
   vendor: microsoft
   name: Microsoft OneNote

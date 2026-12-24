@@ -1,0 +1,24 @@
+# Status and compatibility are maintainer-reported (public beta, v0.2.1).
+slug: skitchcraft
+name: SkitchCraft
+authors: [erwannrobin]
+repository: https://github.com/ErwannRobin/SkitchCraft
+originals: [skitch]
+category: productivity
+languages: [Rust, TypeScript]
+platforms: [macOS, Windows, Linux, Web]
+browser_url: https://skitchcraft.app/
+status: beta
+compatibility: partial
+summary: Skitch-style screenshot capture and annotation with arrows, text, shapes, stamps and pixelation, plus PDF markup.
+description: "Independent Tauri and Rust app reproducing Skitch's capture-and-annotate workflow: one tool strip with tapered arrows, text, rectangles, ellipses, pen, highlighter, step numbers, stamps and pixelation burned into the pixels. Adds PDF annotation and in-place text edits, a folder image viewer with EXIF metadata, side-by-side comparison and optional link sharing. Runs locally without an account, in 20 languages."
+license: MIT
+website: https://skitchcraft.com/
+limitations: "Public beta; compatibility is maintainer-reported. Does not open Skitch's own files or sync with Evernote. Link sharing uses the project's own hosted service. Screen recording on Windows and Linux needs ffmpeg (Wayland: wf-recorder and slurp)."
+screenshots:
+  - src: https://raw.githubusercontent.com/ErwannRobin/SkitchCraft/main/docs/screenshots/hero.png
+    alt: "SkitchCraft annotating a dashboard screenshot with an arrow, a callout, a highlight, a stamp and pixelated e-mail addresses."
+  - src: https://raw.githubusercontent.com/ErwannRobin/SkitchCraft/main/docs/screenshots/annotate-dark.png
+    alt: "Annotating a landscape in the dark theme, with the stickers and stamps panel open."
+  - src: https://raw.githubusercontent.com/ErwannRobin/SkitchCraft/main/docs/screenshots/pdf.png
+    alt: "A two-page PDF open with find results highlighted and a page strip."
