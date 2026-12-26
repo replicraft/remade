@@ -1,0 +1,21 @@
+# Scope and compatibility are maintainer-reported in the repository (README, CHANGELOG.md, CLEAN_ROOM.md, docs/known-gaps.md, docs/compat/).
+slug: gidora
+name: Gidora
+authors: [occupysaas]
+repository: https://github.com/occupysaas/gidora
+originals: [jira]
+category: productivity
+languages: [Go, TypeScript]
+platforms: [Linux, macOS, Windows, Web]
+status: alpha
+compatibility: partial
+summary: A self-hosted issue tracker with boards, sprints, workflows and JQL search, following part of the Jira Cloud REST API.
+description: A clean-room issue tracker that aims to work with clients written for the Jira Cloud REST API, built with Go, PostgreSQL and Vue. The 0.2.0-rc.1 preview has projects, issues, boards, backlogs, sprints, custom workflows and fields, attachments, notifications, permission schemes, issue security, JQL search and OpenID Connect sign-in, in five languages. Its CI runs unmodified jira-cli against the server.
+license: Apache-2.0
+docs: https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md
+limitations: Early preview without a security review; not for sensitive data or internet exposure. Implements a small part of the Jira Cloud REST API, and only jira-cli has been tested, with some commands missing. No sub-tasks, issue links, reports, dashboards, webhooks, apps or Jira import yet.
+screenshots:
+  - src: https://raw.githubusercontent.com/occupysaas/gidora/main/docs/images/board-light.png
+    alt: "Gidora: a project board with cards in the columns To Do, In Progress and Done."
+  - src: https://raw.githubusercontent.com/occupysaas/gidora/main/docs/images/issue.png
+    alt: "Gidora: an issue with formatted text, comments and its details at the side."
