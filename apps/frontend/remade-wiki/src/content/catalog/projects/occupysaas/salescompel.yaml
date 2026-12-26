@@ -11,13 +11,13 @@ languages:
   - TypeScript
 platforms:
   - Web
-status: experimental
+status: alpha
 compatibility: partial
-summary: A Salesforce-style CRM with a compatible REST, SOQL and Bulk API, dynamic objects, reports and a web record editor.
-description: Independent Salesforce replacement targeting client, data and customization compatibility, built with Go, PostgreSQL and Vue. Implements tenant-isolated dynamic objects and typed fields, a SOQL engine, Composite and Collections, Bulk API 2.0, OAuth login, Metadata API deploys, Recycle Bin, Lead conversion, and reports and dashboards. Unmodified sf CLI, JSforce and simple-salesforce queries pass its acceptance tests.
+summary: A self-hosted sales CRM with Salesforce-compatible REST, SOQL and Bulk APIs, custom objects, flows, reports and dashboards.
+description: Independent Salesforce replacement targeting client, data and customization compatibility, built with Go, PostgreSQL and Vue. Covers leads, accounts, opportunities, quotes, campaigns, forecasts, reports and dashboards, with custom objects, formulas, validation rules, sharing, flows and approvals. Serves OAuth, REST, SOQL, SOSL, Composite, Bulk API 2.0 and parts of SOAP and the Metadata API to unmodified sf CLI, JSforce and simple-salesforce, and includes org migration tools.
 license: Apache-2.0
-docs: https://github.com/occupysaas/salescompel/blob/main/docs/superpowers/specs/2026-11-04-salescompel-first-release-roadmap-design.md
-limitations: Not production-ready or certified Salesforce-compatible; an early 0.x preview is the next goal. Apex, Flow, LWC, Aura and Visualforce are excluded from the first release. SOSL, several SOQL features, limit enforcement and broader migration, security and integration support remain pending.
+docs: https://github.com/occupysaas/salescompel/blob/main/docs/compatibility.md
+limitations: Early 0.x preview for new teams and simple orgs; not certified Salesforce-compatible. Apex, Lightning components, Aura and Visualforce are stored but never run. Flows and other automation run in part. Case, Contract, Order and Asset objects and SAML sign-in are missing, and only API version 65.0 is served.
 screenshots:
-  - src: https://raw.githubusercontent.com/occupysaas/salescompel/main/docs/pics/ui-prototype.png
-    alt: "SalesCompel: contact list and CRM navigation."
+  - src: https://raw.githubusercontent.com/occupysaas/salescompel/main/docs/pics/dashboard-light.png
+    alt: "SalesCompel: dashboard with the pipeline total and bar charts by stage and by opportunity."
