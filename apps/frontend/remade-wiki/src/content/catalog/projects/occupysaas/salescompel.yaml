@@ -11,13 +11,13 @@ languages:
   - TypeScript
 platforms:
   - Web
-status: alpha
+status: beta
 compatibility: partial
 summary: A self-hosted sales CRM with Salesforce-compatible REST, SOQL and Bulk APIs, custom objects, flows, reports and dashboards.
 description: Independent Salesforce replacement targeting client, data and customization compatibility, built with Go, PostgreSQL and Vue. Covers leads, accounts, opportunities, quotes, campaigns, forecasts, reports and dashboards, with custom objects, formulas, validation rules, sharing, flows and approvals. Serves OAuth, REST, SOQL, SOSL, Composite, Bulk API 2.0 and parts of SOAP and the Metadata API to unmodified sf CLI, JSforce and simple-salesforce, and includes org migration tools.
 license: Apache-2.0
 docs: https://github.com/occupysaas/salescompel/blob/main/docs/compatibility.md
-limitations: Early 0.x preview for new teams and simple orgs; not certified Salesforce-compatible. Apex, Lightning components, Aura and Visualforce are stored but never run. Flows and other automation run in part. Case, Contract, Order and Asset objects and SAML sign-in are missing, and only API version 65.0 is served.
+limitations: A 0.x beta for new teams and simple orgs. The maintainer estimates about 50% Salesforce parity; this is not independently verified. Apex, Lightning components, Aura and Visualforce are stored but never run. Flows and other automation run in part. Case, Contract, Order and Asset objects and SAML sign-in are missing, and only API version 65.0 is served.
 screenshots:
   - src: https://raw.githubusercontent.com/occupysaas/salescompel/main/docs/pics/dashboard-light.png
     alt: "SalesCompel: dashboard with the pipeline total and bar charts by stage and by opportunity."
