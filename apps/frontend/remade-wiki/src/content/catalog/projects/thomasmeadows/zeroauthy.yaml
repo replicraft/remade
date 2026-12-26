@@ -7,13 +7,13 @@ originals: [auth0]
 category: developer-tools
 languages: [Go, TypeScript]
 platforms: [Linux, macOS]
-status: beta
+status: stable
 compatibility: high
 summary: "A self-hostable identity server that speaks Auth0's Authentication and Management APIs for existing SDKs and tools."
 description: An independently developed identity server targeting Auth0's Authentication and Management APIs, so existing Auth0 SDKs and tools can work unchanged. Provides Universal Login, MFA, passkeys, passwordless, social and enterprise connections, Actions, organizations, SCIM and an admin console, with SQLite, PostgreSQL, MySQL or plugin storage. Can also run as a local Auth0 stand-in for tests.
 license: Apache-2.0
 docs: https://github.com/occupysaas/zeroauthy/blob/main/docs/compatibility.md
-limitations: Version 1.0 is a release-candidate early preview. Guardian push and Duo MFA, implicit and hybrid flows, Classic Login, some SAML bindings and Early Access Management API routes are unsupported; some settings are stored only. OpenID Foundation certification covers the Basic, Config and Form Post OP profiles, not all Auth0 features. Parity claims are maintainer-reported.
+limitations: Guardian push and Duo MFA, implicit and hybrid flows, Classic Login, SAML artifact binding and Early Access Management API routes are unsupported; some settings are stored only. OpenID Foundation certification covers the Basic, Config and Form Post OP profiles, not all Auth0 features. Parity claims are maintainer-reported.
 screenshots:
   - src: https://raw.githubusercontent.com/occupysaas/zeroauthy/main/docs/pics/console-applications.png
     alt: "zeroauthy: administration console with application records."
