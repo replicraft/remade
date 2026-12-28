@@ -1,0 +1,19 @@
+slug: holidaydecomp
+name: holidaydecomp
+authors: [maci0]
+repository: https://github.com/maci0/holidaydecomp
+originals: [holiday-island]
+category: games
+languages: [Pascal]
+platforms: [Windows, Linux]
+status: beta
+compatibility: high
+summary: Object Pascal reconstruction of Holiday Island that rebuilds the German and English retail executables byte for byte.
+description: Reconstructs the Object Pascal source of Holiday Island (1996) and rebuilds the German and English retail HOLIDAY.EXE byte for byte. Also builds an experimental native Win32 HOLIDAYPLUS.EXE with larger windows, 2x scaling and two-player LAN or internet play, plus a Linux Flatpak launcher.
+license: Unlicensed
+website: https://maci0.github.io/holidaydecomp/
+docs: https://github.com/maci0/holidaydecomp#readme
+limitations: Playing needs the original German or English CD or ISO, or the optional CC0 replacement asset pack holiday-free-data. The repository ships no original game files. Win32 builds are experimental; gameplay and saves are not fully tested. No project license file is present.
+screenshots:
+  - src: https://raw.githubusercontent.com/maci0/holiday-free-data/main/screenshots/hd-resort-de.webp
+    alt: Holiday Island resort built with the CC0 replacement assets.
