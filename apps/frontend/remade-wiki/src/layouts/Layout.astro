@@ -39,6 +39,12 @@ const remadeMetadata = (await loadMetadata())["replicraft/remade"];
 		{noindex && <meta content="noindex, follow" name="robots" />}
 		<link href={canonical} rel="canonical">
 		<link href="/llms.txt" rel="describedby" type="text/plain">
+		<link
+			href={new URL("/rss.xml", Astro.site)}
+			rel="alternate"
+			title="Remade"
+			type="application/rss+xml"
+		>
 		<link href="/favicon.svg" rel="icon" type="image/svg+xml">
 		<link href="/favicon.ico" rel="icon">
 		<link href="/apple-touch-icon.png" rel="apple-touch-icon">

@@ -21,6 +21,7 @@
 	},
 	"dependencies": {
 		"@astrojs/react": "^7.0.1",
+		"@astrojs/rss": "^4.0.20",
 		"@astrojs/sitemap": "^3.7.4",
 		"@fontsource-variable/open-sans": "^5.3.0",
 		"@tailwindcss/vite": "^4.3.3",
