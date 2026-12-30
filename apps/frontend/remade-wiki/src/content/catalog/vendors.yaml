@@ -773,3 +773,5 @@
   name: ServiceNow
 - slug: bamboohr
   name: BambooHR
+- slug: intercom
+  name: Intercom

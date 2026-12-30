@@ -3161,3 +3161,8 @@
   name: BambooHR
   url: https://www.bamboohr.com/
   category: productivity
+- slug: intercom
+  vendor: intercom
+  name: Intercom
+  url: https://www.intercom.com/
+  category: productivity
