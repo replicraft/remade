@@ -1,0 +1,21 @@
+# Scope and compatibility are maintainer-reported in the repository (README, CHANGELOG.md, CLEAN_ROOM.md, docs/known-gaps.md, docs/compat/).
+slug: sophidora
+name: Sophidora
+authors: [occupysaas]
+repository: https://github.com/occupysaas/sophidora
+originals: [confluence]
+category: productivity
+languages: [Go, TypeScript]
+platforms: [Linux, macOS, Windows, Web]
+status: alpha
+compatibility: partial
+summary: A self-hosted team wiki with page history, comments, search, Confluence space import and a Confluence-compatible REST API.
+description: A clean-room team wiki that aims to work with programs written for Confluence, built with Go, PostgreSQL and Vue. The 0.1.0-rc.1 preview has spaces and page trees, an editor with tables and macros, version history, inline comments, permissions, templates, notifications and a CQL-like search. It serves version 2 of the Confluence Cloud REST API and parts of version 1, tested with unmodified md2conf and mark, and imports spaces from XML exports.
+license: Apache-2.0
+docs: https://github.com/occupysaas/sophidora/blob/main/docs/known-gaps.md
+limitations: An early release-candidate preview, not ready to rely on. Programs can only read and write pages in storage format. Blog posts are not imported, some macros only show their name, and the compatible API has gaps. Import was tried with one small Confluence Cloud export, never with one from self-hosted Confluence. Its security has had no independent review.
+screenshots:
+  - src: https://raw.githubusercontent.com/occupysaas/sophidora/main/docs/images/page-light.png
+    alt: "Sophidora: a wiki page with labels, a panel, a table and commented text, beside the tree of pages."
+  - src: https://raw.githubusercontent.com/occupysaas/sophidora/main/docs/images/editor.png
+    alt: "Sophidora: the page editor with a toolbar for text, lists, links, pictures and tables."

@@ -3144,3 +3144,9 @@
   url: https://www.docusign.com/products/electronic-signature
   category: productivity
   aliases: [Docusign]
+- slug: confluence
+  vendor: atlassian
+  name: Confluence
+  url: https://www.atlassian.com/software/confluence
+  category: productivity
+  aliases: [Atlassian Confluence]
