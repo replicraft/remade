@@ -775,3 +775,5 @@
   name: BambooHR
 - slug: intercom
   name: Intercom
+- slug: databricks
+  name: Databricks

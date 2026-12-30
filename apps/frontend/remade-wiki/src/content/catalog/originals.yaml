@@ -3171,3 +3171,9 @@
   name: Slack
   url: https://slack.com/
   category: productivity
+- slug: databricks
+  vendor: databricks
+  name: Databricks
+  url: https://www.databricks.com/
+  category: developer-tools
+  aliases: [Databricks Data Intelligence Platform]

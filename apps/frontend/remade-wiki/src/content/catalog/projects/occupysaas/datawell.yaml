@@ -1,0 +1,16 @@
+# Scope is maintainer-reported in the repository (README, CLEAN_ROOM.md, docs/engines.md, docs/paths/).
+slug: datawell
+name: DataWell
+authors: [occupysaas]
+repository: https://github.com/occupysaas/datawell
+originals: [databricks]
+category: developer-tools
+languages: [Go, TypeScript]
+platforms: [Linux, Web]
+status: planned
+compatibility: targeting
+summary: A planned self-hosted data workspace with notebooks, SQL, jobs and a catalog on Apache Spark, targeting the main Databricks APIs.
+description: An independent data workspace for small teams, planned on top of Apache Spark and Unity Catalog, that aims to work with programs written for the main Databricks APIs. The roadmap covers notebooks, a SQL editor, scheduled jobs, table permissions and import of notebooks, queries and tables. So far the Go and Vue foundation exists, with sign-in and management of people and groups, and a local Spark, catalog and storage stack.
+license: Apache-2.0
+docs: https://github.com/occupysaas/datawell/blob/main/docs/paths/README.md
+limitations: No data features work yet. There are no notebooks, SQL, jobs or tables, the server does not use Spark or the catalog, and no Databricks API is implemented. There is no release.
