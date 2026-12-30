@@ -1,0 +1,17 @@
+# Scope and ancestry are maintainer-reported in the repository (README, PORTING.md, NOTICE, docs/compat/coverage.md, docs/paths/).
+# Based on Zulip, an independent Apache-2.0 codebase that is not the listed target. This is not a clean-room project.
+slug: whisperwell
+name: Whisperwell
+authors: [occupysaas]
+repository: https://github.com/occupysaas/whisperwell
+originals: [slack]
+category: productivity
+languages: [Go, TypeScript]
+platforms: [Linux, Web]
+status: alpha
+compatibility: targeting
+summary: A self-hosted team chat server ported from Zulip to Go and Vue, with Slack API compatibility and import planned.
+description: A team chat intended as a Slack replacement, ported from the open-source Zulip to Go and Vue and not a clean-room project. Its development version has people, groups, invitations, channels, messages with topics and live events, served through Zulip's API. The roadmap plans Slack-compatible incoming webhooks, then Slack's main API methods, events and interactive blocks, and import from Slack exports.
+license: Apache-2.0
+docs: https://github.com/occupysaas/whisperwell/blob/main/docs/compat/coverage.md
+limitations: Early development with no release yet. No Slack compatibility is implemented; programs written for Slack do not work with it. The web app covers sign-in and administration but cannot show or send messages, which only work through the API. 53 of the 114 Zulip operations planned for 0.1.0 are built. Editing, reactions, search, file uploads and calls are missing.

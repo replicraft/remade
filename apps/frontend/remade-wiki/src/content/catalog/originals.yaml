@@ -3166,3 +3166,8 @@
   name: Intercom
   url: https://www.intercom.com/
   category: productivity
+- slug: slack
+  vendor: salesforce
+  name: Slack
+  url: https://slack.com/
+  category: productivity
