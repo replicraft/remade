@@ -1,0 +1,21 @@
+# Scope and compatibility are maintainer-reported in the repository (README, CHANGELOG.md, CLEAN_ROOM.md, docs/known-gaps.md, docs/compat/).
+slug: servidora
+name: Servidora
+authors: [occupysaas]
+repository: https://github.com/occupysaas/servidora
+originals: [servicenow-itsm]
+category: productivity
+languages: [Go, TypeScript]
+platforms: [Linux, macOS, Windows, Web]
+status: alpha
+compatibility: partial
+summary: A self-hosted IT service desk with incidents, requests, changes and a portal, plus ServiceNow-compatible Table and related APIs.
+description: A clean-room IT service desk on a general table engine, built with Go, PostgreSQL and Vue. The 0.1.0-rc.1 preview has incidents, problems, changes, a request catalog with approvals, service levels, configuration items, flows, email, dashboards and a self-service portal. Its Table, Attachment, Aggregate, Import Set and Service Catalog APIs target programs written for ServiceNow, and are tested with unmodified PySNC and pysnow.
+license: Apache-2.0
+docs: https://github.com/occupysaas/servidora/blob/main/docs/known-gaps.md
+limitations: An early release-candidate preview, not ready to rely on. The APIs use JSON only and API tokens instead of OAuth, and some query operators are refused. There is no server-side scripting, Batch API or Scripted REST API. Import Sets write directly to a table without transform maps. CSV and JSON imports bring current values only, without history, comments or files.
+screenshots:
+  - src: https://raw.githubusercontent.com/occupysaas/servidora/main/docs/pics/dashboard-light.png
+    alt: "Servidora: a dashboard with open tasks, service levels met and bar charts of work by priority and age."
+  - src: https://raw.githubusercontent.com/occupysaas/servidora/main/docs/pics/incidents-light.png
+    alt: "Servidora: a list of incidents with their number, description, state, priority and assignment group."
