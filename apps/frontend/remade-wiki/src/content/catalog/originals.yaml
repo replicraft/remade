@@ -3156,3 +3156,8 @@
   url: https://www.servicenow.com/products/itsm.html
   category: productivity
   aliases: [ServiceNow, ServiceNow ITSM]
+- slug: bamboohr
+  vendor: bamboohr
+  name: BambooHR
+  url: https://www.bamboohr.com/
+  category: productivity

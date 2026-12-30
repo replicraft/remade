@@ -1,0 +1,16 @@
+# Scope and compatibility are maintainer-reported in the repository (README, CLEAN_ROOM.md, docs/known-gaps.md, docs/compat/decisions.md, docs/paths/).
+slug: serenehr
+name: SereneHR
+authors: [occupysaas]
+repository: https://github.com/occupysaas/serenehr
+originals: [bamboohr]
+category: productivity
+languages: [Go, TypeScript]
+platforms: [Linux, Web]
+status: alpha
+compatibility: partial
+summary: A self-hosted HR system with employee records, time off, approvals and reports, following parts of the BambooHR API.
+description: A clean-room HR system for US companies with about 20 to 200 people, made to work with programs written for BambooHR and built with Go, PostgreSQL and Vue. Its development version has employee records with job and pay history, a directory and org chart, access by role and field, time off policies, accrual, requests and approvals, holidays, reports and a change log. Parts of the BambooHR API are checked with BambooHR's own Python and PHP libraries.
+license: Apache-2.0
+docs: https://github.com/occupysaas/serenehr/blob/main/docs/known-gaps.md
+limitations: Early development with no release yet; it runs from source with Docker. Only part of the 81 BambooHR operations planned for 0.1.0, out of 397, is built, with JSON answers and no OAuth. Performance reviews, custom fields, employee files, hiring, email notifications and import from BambooHR are planned, not implemented. Payroll and benefits are not in scope for 0.1.0.

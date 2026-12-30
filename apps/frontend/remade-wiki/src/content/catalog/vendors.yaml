@@ -771,3 +771,5 @@
   name: Docusign
 - slug: servicenow
   name: ServiceNow
+- slug: bamboohr
+  name: BambooHR
