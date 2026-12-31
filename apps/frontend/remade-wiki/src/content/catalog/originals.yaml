@@ -3138,3 +3138,42 @@
   name: RustRover
   url: https://www.jetbrains.com/rust/
   category: developer-tools
+- slug: docusign-esignature
+  vendor: docusign
+  name: Docusign eSignature
+  url: https://www.docusign.com/products/electronic-signature
+  category: productivity
+  aliases: [Docusign]
+- slug: confluence
+  vendor: atlassian
+  name: Confluence
+  url: https://www.atlassian.com/software/confluence
+  category: productivity
+  aliases: [Atlassian Confluence]
+- slug: servicenow-itsm
+  vendor: servicenow
+  name: ServiceNow IT Service Management
+  url: https://www.servicenow.com/products/itsm.html
+  category: productivity
+  aliases: [ServiceNow, ServiceNow ITSM]
+- slug: bamboohr
+  vendor: bamboohr
+  name: BambooHR
+  url: https://www.bamboohr.com/
+  category: productivity
+- slug: intercom
+  vendor: intercom
+  name: Intercom
+  url: https://www.intercom.com/
+  category: productivity
+- slug: slack
+  vendor: salesforce
+  name: Slack
+  url: https://slack.com/
+  category: productivity
+- slug: databricks
+  vendor: databricks
+  name: Databricks
+  url: https://www.databricks.com/
+  category: developer-tools
+  aliases: [Databricks Data Intelligence Platform]

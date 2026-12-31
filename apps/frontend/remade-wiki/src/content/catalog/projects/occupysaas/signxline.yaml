@@ -1,0 +1,19 @@
+# Scope and compatibility are maintainer-reported in the repository (README, CHANGELOG.md, docs/compat/matrix.md).
+slug: signxline
+name: signxline
+authors: [occupysaas]
+repository: https://github.com/occupysaas/signxline
+originals: [docusign-esignature]
+category: productivity
+languages: [Rust, TypeScript]
+platforms: [Linux, Web]
+status: alpha
+compatibility: partial
+summary: A self-hosted e-signature server that speaks the Docusign eSignature REST API, with browser signing and sealed PDFs.
+description: A clean-room electronic-signature platform targeting wire compatibility with the Docusign eSignature REST API v2.1, so apps using Docusign's official SDKs can switch by changing base paths and credentials. The 0.2.0-rc.1 preview adds a web console for senders to signing by email, text or embedded in an app, and serves templates, workflows, bulk sending, brands and signing groups through the API. Its tests run Docusign's Node, Python, Java and C# example programs unchanged.
+license: Apache-2.0
+docs: https://github.com/occupysaas/signxline/blob/main/docs/compat/matrix.md
+limitations: An early release-candidate preview, not ready for production. Implements 172 REST operations, many with documented differences. Templates, users, brands and bulk sending have no console pages yet. Formula fields, ID checks beyond access codes and phone, and SOAP or XML Connect messages are unsupported. The desktop app has no release.
+screenshots:
+  - src: https://raw.githubusercontent.com/occupysaas/signxline/main/docs/images/signing.png
+    alt: "signxline: a contract on the signing page, on a computer and on a phone."

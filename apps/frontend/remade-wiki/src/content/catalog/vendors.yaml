@@ -767,3 +767,13 @@
   name: StreamFab
 - slug: bitwig
   name: Bitwig
+- slug: docusign
+  name: Docusign
+- slug: servicenow
+  name: ServiceNow
+- slug: bamboohr
+  name: BambooHR
+- slug: intercom
+  name: Intercom
+- slug: databricks
+  name: Databricks
