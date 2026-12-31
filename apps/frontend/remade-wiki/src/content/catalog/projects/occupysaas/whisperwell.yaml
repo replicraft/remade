@@ -11,7 +11,7 @@ platforms: [Linux, Web]
 status: alpha
 compatibility: targeting
 summary: A self-hosted team chat server ported from Zulip to Go and Vue, with Slack API compatibility and import planned.
-description: A team chat intended as a Slack replacement, ported from the open-source Zulip to Go and Vue and not a clean-room project. Its development version has people, groups, invitations, channels, messages with topics and live events, served through Zulip's API. The roadmap plans Slack-compatible incoming webhooks, then Slack's main API methods, events and interactive blocks, and import from Slack exports.
+description: A team chat intended as a Slack replacement, ported from the open-source Zulip to Go and Vue and not a clean-room project. The 0.1.0-rc.1 preview has channels, topics and direct messages in a web app, with mentions, reactions, files, groups, permissions and invitations, served through Zulip's API. The roadmap plans Slack-compatible incoming webhooks, then Slack's main API methods, events and interactive blocks, and import from Slack exports.
 license: Apache-2.0
 docs: https://github.com/occupysaas/whisperwell/blob/main/docs/compat/coverage.md
-limitations: Early development with no release yet. No Slack compatibility is implemented; programs written for Slack do not work with it. The web app covers sign-in and administration but cannot show or send messages, which only work through the API. 53 of the 114 Zulip operations planned for 0.1.0 are built. Editing, reactions, search, file uploads and calls are missing.
+limitations: An early release-candidate preview, not ready for production; its security review is still to come. No Slack compatibility is implemented; programs written for Slack do not work with it. 89 of the 115 Zulip operations planned for 0.1.0 work. Search, notifications, moving messages between topics, bots and imports from Zulip or Slack are missing.
