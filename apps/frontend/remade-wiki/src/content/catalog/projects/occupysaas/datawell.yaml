@@ -7,10 +7,10 @@ originals: [databricks]
 category: developer-tools
 languages: [Go, TypeScript]
 platforms: [Linux, Web]
-status: planned
-compatibility: targeting
-summary: A planned self-hosted data workspace with notebooks, SQL, jobs and a catalog on Apache Spark, targeting the main Databricks APIs.
-description: An independent data workspace for small teams, planned on top of Apache Spark and Unity Catalog, that aims to work with programs written for the main Databricks APIs. The roadmap covers notebooks, a SQL editor, scheduled jobs, table permissions and import of notebooks, queries and tables. So far the Go and Vue foundation exists, with sign-in and management of people and groups, and a local Spark, catalog and storage stack.
+status: alpha
+compatibility: partial
+summary: A self-hosted data workspace with a SQL editor, data catalog and notebook editing on Apache Spark, following parts of the Databricks APIs.
+description: A clean-room data workspace for small teams on Apache Spark and Unity Catalog, made to work with programs written for the main Databricks APIs. The 0.1.0-rc.1 preview runs SQL, browses tables with their columns, history and access, edits and versions notebooks, and manages people, groups and service accounts. Compatible APIs cover parts of SQL, catalog, workspace, permissions and compute. Running notebooks and scheduled jobs are planned.
 license: Apache-2.0
-docs: https://github.com/occupysaas/datawell/blob/main/docs/paths/README.md
-limitations: No data features work yet. There are no notebooks, SQL, jobs or tables, the server does not use Spark or the catalog, and no Databricks API is implemented. There is no release.
+docs: https://github.com/occupysaas/datawell/blob/main/docs/compat/api.md
+limitations: An early release-candidate preview for made-up data and trusted people only, not ready for production. Notebooks cannot be run, and there are no jobs, charts or dashboards. Its sandbox for running code has not been properly tested against break-outs, and there has been no full security review. It has not been checked with Databricks' own client libraries.
