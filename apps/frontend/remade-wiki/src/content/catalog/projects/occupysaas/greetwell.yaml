@@ -6,11 +6,11 @@ repository: https://github.com/occupysaas/greetwell
 originals: [intercom]
 category: productivity
 languages: [Go, TypeScript]
-platforms: [Linux, Web]
+platforms: [Linux, macOS, Web]
 status: alpha
 compatibility: partial
-summary: A self-hosted customer support inbox with contacts, teams and saved replies, following parts of the Intercom REST API.
-description: A clean-room customer support product made to work with programs written for Intercom, built with Go, PostgreSQL and Vue. Its development version has contacts and companies, conversations with private notes and files, a shared inbox with live updates, teams and assignment, roles, saved replies and mentions. The compatible API follows version 2.14 of Intercom's API and covers contacts, companies, conversations and teams so far.
+summary: A self-hosted customer support inbox with contacts, teams, saved replies and reports, following parts of the Intercom REST API.
+description: A clean-room customer support product made to work with programs written for Intercom, built with Go, PostgreSQL and Vue. The 0.1.0-rc.1 preview has contacts and companies, a shared inbox with private notes, files and search, teams and assignment, response targets, roles, saved replies, reports, data export and deletion, and encrypted backups. The compatible API follows version 2.14 of Intercom's API for contacts, companies, conversations, admins and teams.
 license: Apache-2.0
 docs: https://github.com/occupysaas/greetwell/blob/main/docs/compat/decisions.md
-limitations: Early development with no release yet; it runs from source with Docker. The website chat widget, email channel, tickets, help center, tags, custom attributes, reports, webhooks and import from Intercom are planned, not implemented, so customers cannot write in from a website yet. It has not been checked with Intercom's own client libraries.
+limitations: An early release-candidate preview, not ready for real customers. The website chat widget, answering by email, tickets, help center, tags, custom attributes, webhooks and import from Intercom are not in this release, so customers cannot write in from a website yet. It has not been checked with Intercom's own client libraries.
