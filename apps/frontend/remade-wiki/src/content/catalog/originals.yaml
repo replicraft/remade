@@ -3138,3 +3138,15 @@
   name: RustRover
   url: https://www.jetbrains.com/rust/
   category: developer-tools
+- slug: holiday-island
+  vendor: sunflowers
+  name: Holiday Island
+  url: https://en.wikipedia.org/wiki/Holiday_Island_(video_game)
+  category: games
+- slug: europa-1400-the-guild
+  vendor: jowood
+  name: "Europa 1400: The Guild"
+  url: https://en.wikipedia.org/wiki/Europa_1400:_The_Guild
+  category: games
+  aliases:
+    - Die Gilde

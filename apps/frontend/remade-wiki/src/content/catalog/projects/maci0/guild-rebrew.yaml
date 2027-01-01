@@ -1,0 +1,16 @@
+slug: guild-rebrew
+name: guild-rebrew
+authors: [maci0]
+repository: https://github.com/maci0/guild-rebrew
+originals: [europa-1400-the-guild]
+category: games
+languages: [C]
+platforms: [Windows]
+status: alpha
+compatibility: partial
+summary: "C89 reconstruction of Europa 1400: The Guild that rebuilds both servers and the English Direct3D client byte for byte."
+description: "Reconstructs the C89 source of Europa 1400: The Guild / Die Gilde Gold Edition 2.06 (2002) and rebuilds it with Microsoft Visual C++ 6. The English server.dll, the German server_de.dll and the English GoldTL client Europa1400Gold_TL.exe match the originals byte for byte."
+license: Unlicensed
+website: https://maci0.github.io/guild-rebrew/
+docs: https://github.com/maci0/guild-rebrew#readme
+limitations: Requires the original game files; the repository ships none. The English DirectDraw client and both German clients link but are not yet byte-identical. No LICENSE file is present; an earlier README mention of MIT is not confirmed by a license file.
